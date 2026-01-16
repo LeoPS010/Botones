@@ -1,2 +1,2 @@
-# botonBasico
-Plantilla para descargar y empezar con algo de Javascript
+# BOTONES
+3 botones que cambian colores
