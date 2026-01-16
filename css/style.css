@@ -1,0 +1,37 @@
+#botonNombre {
+    border: none;
+    padding: 12px 20px;
+    background-color: #5c7cfa;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-family: 'Helvetica', sans-serif;
+    font-size: larger;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#botonApellido1 {
+    border: none;
+    padding: 12px 20px;
+    background-color: #f06595;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-family: 'Helvetica', sans-serif;
+    font-size: larger;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#botonApellido2 {
+    border: none;
+    padding: 12px 20px;
+    background-color: #c8ff00;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-family: 'Helvetica', sans-serif;
+    font-size: larger;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
